@@ -1,0 +1,18 @@
+{
+  "appId": "com.hallbooking.manager",
+  "appName": "Hall Booking Manager",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#7C3AED"
+  },
+  "ios": {},
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#7C3AED",
+      "showSpinner": false
+    }
+  }
+}
